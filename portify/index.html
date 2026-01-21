@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio - Mid-Level Python Engineer">
+    <meta name="keywords" content="Python, Software Engineer, Backend Developer, Web Development, Portfolio">
+    <meta name="author" content="Muhammad Obi">
+    <title>Muhammad Obi | Python Engineer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Muhammad Obi</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="hero-greeting">Hi, my name is</p>
+                    <h1 class="hero-title">Muhammad Obi</h1>
+                    <h2 class="hero-subtitle">
+                        I build <span class="typing-text" id="typing-text"></span>
+                    </h2>
+                    <p class="hero-description">
+                        Mid-level Python Engineer specializing in building scalable backend systems,
+                        RESTful APIs, and data-driven applications. Passionate about clean code,
+                        system design, and modern development practices.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-buttons">
+                                <span class="btn-close"></span>
+                                <span class="btn-minimize"></span>
+                                <span class="btn-maximize"></span>
+                            </div>
+                            <div class="window-title">main.py</div>
+                        </div>
+                        <div class="window-body">
+                            <pre><code><span class="keyword">class</span> <span class="class-name">PythonEngineer</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="param">self</span>):
+        <span class="param">self</span>.name = <span class="string">"Muhammad Obi"</span>
+        <span class="param">self</span>.role = <span class="string">"Python Engineer"</span>
+        <span class="param">self</span>.skills = [
+            <span class="string">"Python"</span>, <span class="string">"Django"</span>, <span class="string">"FastAPI"</span>,
+            <span class="string">"PostgreSQL"</span>, <span class="string">"Docker"</span>, <span class="string">"AWS"</span>
+        ]
+    
+    <span class="keyword">def</span> <span class="function">get_expertise</span>(<span class="param">self</span>):
+        <span class="keyword">return</span> {
+            <span class="string">"backend"</span>: <span class="string">"Expert"</span>,
+            <span class="string">"apis"</span>: <span class="string">"Advanced"</span>,
+            <span class="string">"databases"</span>: <span class="string">"Advanced"</span>
+        }</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" class="scroll-link">
+                    <span class="scroll-text">Scroll Down</span>
+                    <div class="scroll-icon">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01.</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="images/profile.jpg" alt="Muhammad Obi - Python Engineer" class="profile-image">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <p>
+                        I'm a passionate Python engineer with a strong foundation in building robust,
+                        scalable backend systems. My journey in software development began with a curiosity
+                        for solving complex problems and has evolved into a career focused on creating
+                        efficient, maintainable solutions.
+                    </p>
+                    <p>
+                        With expertise in Python frameworks like Django and FastAPI, I specialize in
+                        developing RESTful APIs, microservices architectures, and data processing pipelines.
+                        I'm committed to writing clean, testable code and following best practices in
+                        software engineering.
+                    </p>
+                    <p>
+                        Currently, I'm focused on expanding my knowledge in cloud technologies, DevOps
+                        practices, and system design patterns. I enjoy collaborating with cross-functional
+                        teams and contributing to open-source projects.
+                    </p>
+                    <p class="about-highlight">
+                        Here are some technologies I've been working with recently:
+                    </p>
+                    <ul class="tech-list">
+                        <li><i class="fas fa-chevron-right"></i> Python 3.x</li>
+                        <li><i class="fas fa-chevron-right"></i> Django & DRF</li>
+                        <li><i class="fas fa-chevron-right"></i> FastAPI</li>
+                        <li><i class="fas fa-chevron-right"></i> PostgreSQL</li>
+                        <li><i class="fas fa-chevron-right"></i> Docker & K8s</li>
+                        <li><i class="fas fa-chevron-right"></i> AWS Services</li>
+                        <li><i class="fas fa-chevron-right"></i> Redis</li>
+                        <li><i class="fas fa-chevron-right"></i> GraphQL</li>
+                        <li><i class="fas fa-chevron-right"></i> CI/CD Pipelines</li>
+                        <li><i class="fas fa-chevron-right"></i> Git & GitHub</li>
+                    </ul>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="50">0</h3>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="3">0</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="8">0</h3>
+                            <p class="stat-label">Certifications</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-number" data-target="15">0</h3>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02.</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-content">
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-terminal"></i>
+                        Backend Development
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Django / DRF</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">FastAPI</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Flask</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-database"></i>
+                        Databases
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">PostgreSQL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MongoDB</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Redis</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-cloud"></i>
+                        DevOps & Cloud
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Docker</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">AWS (EC2, S3, RDS)</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="75"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Kubernetes</span>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="65"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">CI/CD (GitHub Actions)</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i>
+                        Tools & Others
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">REST APIs</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">GraphQL</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="70"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Unit Testing (Pytest)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03.</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="experience-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="experience-card">
+                                <h3 class="job-title">Mid-Level Python Engineer</h3>
+                                <h4 class="company-name">Tech Solutions Inc.</h4>
+                                <p class="job-duration">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    Jan 2023 - Present
+                                </p>
+                                <ul class="job-responsibilities">
+                                    <li>Architected and developed RESTful APIs serving 100K+ daily requests using Django REST Framework</li>
+                                    <li>Implemented microservices architecture reducing deployment time by 40%</li>
+                                    <li>Optimized database queries resulting in 60% performance improvement</li>
+                                    <li>Led code reviews and mentored junior developers on best practices</li>
+                                    <li>Integrated third-party services and payment gateways (Stripe, PayPal)</li>
+                                </ul>
+                                <div class="job-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Django</span>
+                                    <span class="tag">PostgreSQL</span>
+                                    <span class="tag">Docker</span>
+                                    <span class="tag">AWS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="experience-card">
+                                <h3 class="job-title">Junior Python Developer</h3>
+                                <h4 class="company-name">Digital Innovations Ltd.</h4>
+                                <p class="job-duration">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    Jun 2021 - Dec 2022
+                                </p>
+                                <ul class="job-responsibilities">
+                                    <li>Developed and maintained Django applications for e-commerce platforms</li>
+                                    <li>Built data processing pipelines using Python and Celery</li>
+                                    <li>Collaborated with frontend team to integrate APIs seamlessly</li>
+                                    <li>Wrote comprehensive unit tests achieving 85% code coverage</li>
+                                    <li>Participated in Agile development processes and daily standups</li>
+                                </ul>
+                                <div class="job-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Flask</span>
+                                    <span class="tag">MySQL</span>
+                                    <span class="tag">Celery</span>
+                                    <span class="tag">Redis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="experience-card">
+                                <h3 class="job-title">Software Engineering Intern</h3>
+                                <h4 class="company-name">StartupHub</h4>
+                                <p class="job-duration">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    Jan 2021 - May 2021
+                                </p>
+                                <ul class="job-responsibilities">
+                                    <li>Assisted in developing web scraping tools using Python and BeautifulSoup</li>
+                                    <li>Created automated scripts for data analysis and reporting</li>
+                                    <li>Learned best practices in version control and code documentation</li>
+                                    <li>Contributed to bug fixes and feature enhancements</li>
+                                </ul>
+                                <div class="job-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">Pandas</span>
+                                    <span class="tag">Git</span>
+                                    <span class="tag">REST APIs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                        <div class="project-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">E-Commerce API Platform</h3>
+                        <div class="project-description">
+                            <p>
+                                Comprehensive REST API for an e-commerce platform handling products, orders,
+                                payments, and user management. Implemented JWT authentication, role-based
+                                permissions, and integrated Stripe for payment processing. Deployed using
+                                Docker and AWS ECS with CI/CD pipeline.
+                            </p>
+                        </div>
+                        <div class="project-tech">
+                            <span>Django</span>
+                            <span>DRF</span>
+                            <span>PostgreSQL</span>
+                            <span>Redis</span>
+                            <span>Docker</span>
+                            <span>AWS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="External link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card featured">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-label">Featured Project</span>
+                        <h3 class="project-title">Real-Time Analytics Dashboard</h3>
+                        <div class="project-description">
+                            <p>
+                                FastAPI-based analytics platform processing real-time data streams using
+                                WebSockets. Implemented data aggregation pipelines with Celery, stored
+                                metrics in TimescaleDB, and created visualization APIs. Handles 10K+
+                                concurrent connections with sub-second latency.
+                            </p>
+                        </div>
+                        <div class="project-tech">
+                            <span>FastAPI</span>
+                            <span>WebSockets</span>
+                            <span>Celery</span>
+                            <span>TimescaleDB</span>
+                            <span>RabbitMQ</span>
+                            <span>React</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="External link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content-small">
+                        <div class="project-header-small">
+                            <i class="fas fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="External link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title-small">Social Media API</h3>
+                        <p class="project-description-small">
+                            RESTful API for social networking features including posts, comments,
+                            likes, and real-time notifications using Django Channels.
+                        </p>
+                        <div class="project-tech-small">
+                            <span>Django</span>
+                            <span>Channels</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content-small">
+                        <div class="project-header-small">
+                            <i class="fas fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="External link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title-small">Task Management System</h3>
+                        <p class="project-description-small">
+                            Collaborative task manager with team workspaces, real-time updates,
+                            and advanced filtering. Built with FastAPI and GraphQL.
+                        </p>
+                        <div class="project-tech-small">
+                            <span>FastAPI</span>
+                            <span>GraphQL</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content-small">
+                        <div class="project-header-small">
+                            <i class="fas fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="External link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title-small">Microservices Boilerplate</h3>
+                        <p class="project-description-small">
+                            Production-ready microservices template with authentication, logging,
+                            monitoring, and service discovery using Docker and Kubernetes.
+                        </p>
+                        <div class="project-tech-small">
+                            <span>Python</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-content-small">
+                        <div class="project-header-small">
+                            <i class="fas fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" aria-label="External link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <h3 class="project-title-small">Data Pipeline Framework</h3>
+                        <p class="project-description-small">
+                            ETL pipeline framework for processing and transforming large datasets
+                            with automated scheduling and monitoring capabilities.
+                        </p>
+                        <div class="project-tech-small">
+                            <span>Python</span>
+                            <span>Airflow</span>
+                            <span>Pandas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-cta">
+                <a href="https://github.com/muhammadobi" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                    <span>View More on GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05.</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-intro">
+                    <h3>Let's Work Together</h3>
+                    <p>
+                        I'm currently open to new opportunities and interesting projects.
+                        Whether you have a question, want to collaborate, or just want to say hi,
+                        feel free to reach out. I'll try my best to get back to you!
+                    </p>
+                </div>
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:muhammadkarangwa07@gmail.com">muhammadkarangwa07@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <a href="tel:+96897099759">+968 9709 9759</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>Available for Remote Work</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="https://github.com/muhammadobi" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/muhammad-karangwa-13515122b/" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://x.com/Obidrives" target="_blank" rel="noopener noreferrer" class="social-link" title="Twitter/X">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://www.instagram.com/obi_karangwa/" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.facebook.com/Obidrives" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@Obidrives" target="_blank" rel="noopener noreferrer" class="social-link" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="mailto:muhammadkarangwa07@gmail.com" class="social-link" title="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Designed & Built by Muhammad Obi
+                </p>
+                <p class="footer-copy">
+                    &copy; 2026 All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>
